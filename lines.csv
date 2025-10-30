@@ -1,0 +1,4 @@
+line_id,line_name,stations_seq
+L1,Blue Line,S1;S2;S3;S4;S5;S6
+L2,Red Line,S7;S3;S8;S9;S10
+L3,Green Line,S11;S5;S12;S9
