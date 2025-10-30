@@ -59,6 +59,8 @@ class MetroNetwork:
                         nxt = sids[i+1]
                         self.adj[sid].append(nxt)
 
+                        
+
     def list_stations(self):
         return sorted(self.stations.values(), key=lambda s: s.name)
 
